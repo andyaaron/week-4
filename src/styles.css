@@ -1,0 +1,245 @@
+/* Week 2 harness — carved-stone dark theme, sized for projection.
+   Palette: basalt #1c1917 / slate #292524 / bone #e7e0d3 / ember #ff8a3d / moss #9ab87a */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #1c1917;
+  background-image: radial-gradient(ellipse at 20% -10%, #292018 0%, #1c1917 55%);
+  color: #e7e0d3;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+header {
+  margin-bottom: 40px;
+  border-bottom: 3px solid #44403c;
+  padding-bottom: 24px;
+}
+
+.eyebrow {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ff8a3d;
+  margin: 0 0 8px;
+}
+
+h1 {
+  font-family: "Alfa Slab One", serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  margin: 0 0 12px;
+  color: #f5efe2;
+  text-shadow: 3px 3px 0 #0c0a09;
+}
+
+h1 code,
+h2 code {
+  font-family: "IBM Plex Mono", monospace;
+  color: #ff8a3d;
+}
+
+.lede {
+  color: #a8a29e;
+  max-width: 62ch;
+  margin: 0;
+}
+
+section {
+  margin: 36px 0;
+  padding: 24px;
+  background: #24211e;
+  border: 1px solid #3b362f;
+  border-radius: 4px;
+  box-shadow: 4px 4px 0 #0c0a09;
+}
+
+section.exercise {
+  border-color: #5b4a2e;
+}
+
+h2 {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-size: 24px;
+  margin: 0 0 16px;
+  color: #f5efe2;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 24px 0 8px;
+  color: #d6cdbb;
+}
+
+.part {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: #ff8a3d;
+  color: #1c1917;
+  padding: 3px 8px;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.note {
+  font-size: 14px;
+  color: #a8a29e;
+  border-left: 3px solid #ff8a3d;
+  padding-left: 12px;
+  margin: 0 0 16px;
+}
+
+.note code,
+footer code {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  color: #d6cdbb;
+  background: #1c1917;
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+button.run {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  color: #e7e0d3;
+  background: #35302a;
+  border: 1px solid #57503f;
+  border-bottom-width: 3px;
+  border-radius: 4px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background 0.12s, transform 0.05s;
+}
+
+button.run:hover {
+  background: #423a30;
+}
+
+button.run:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+button.run:focus-visible {
+  outline: 2px solid #ff8a3d;
+  outline-offset: 2px;
+}
+
+button.run.running {
+  background: #2e3a26;
+  border-color: #9ab87a;
+  color: #cfe3b8;
+}
+
+.tag {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #7f2d1d;
+  color: #ffd9c9;
+  border-radius: 2px;
+  padding: 2px 6px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.tag.inline {
+  vertical-align: baseline;
+}
+
+.mount-block {
+  margin: 12px 0;
+}
+
+.demo-component {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 20px;
+  margin: 10px 0 0;
+  padding: 14px 16px;
+  background: #1c1917;
+  border: 1px dashed #57503f;
+  border-radius: 4px;
+}
+
+.demo-component button {
+  font-family: inherit;
+  font-size: 15px;
+  margin-left: 10px;
+  padding: 4px 12px;
+  background: #ff8a3d;
+  color: #1c1917;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 13px;
+  color: #78716c;
+  border-top: 1px solid #3b362f;
+  padding-top: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.run {
+    transition: none;
+  }
+}
+
+.slot {
+  display: inline-block;
+  min-width: 90px;
+  min-height: 1.4em;
+  padding: 2px 8px;
+  background: #292018;
+  border: 1px dashed #57503f;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+
+.badge {
+  background: #7f2d1d;
+  color: #ffd9c9;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.demo-component code {
+  font-size: 12px;
+  color: #a8a29e;
+}
+
+.demo-component h2 {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 18px;
+  margin: 0 0 10px;
+}
